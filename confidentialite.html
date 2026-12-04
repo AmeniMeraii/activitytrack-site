@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Règles de confidentialité · ActivityTrack</title>
+  <meta name="description" content="Comment ActivityTrack traite les données : sur le téléphone, sans serveur, sauvegarde chiffrée.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p><a href="./">← ActivityTrack</a></p>
+    <h1>Règles de confidentialité</h1>
+    <p class="lead">En résumé : tes données restent sur ton téléphone. ActivityTrack n'a aucun serveur,
+      ne montre aucune publicité et ne mesure pas ce que tu fais dans l'appli. Personne d'autre que toi
+      ne peut lire tes sauvegardes.</p>
+
+    <h2>Les données que l'appli utilise</h2>
+    <ul>
+      <li><strong>Ce que tu saisis</strong> : repas, plats, ingrédients, douleur, fatigue, migraines,
+        médicaments, séances. Ces données sont enregistrées dans une base sur ton téléphone.</li>
+      <li><strong>Health Connect</strong>, avec ton autorisation : l'appli <em>lit</em> les pas et les
+        repas enregistrés par d'autres applis (par exemple Garmin Connect et Samsung Health). Elle n'écrit
+        rien dans Health Connect.</li>
+      <li><strong>L'agenda du téléphone</strong>, avec ton autorisation : l'appli <em>lit</em> les
+        événements de ton agenda principal pour afficher la séance du jour. Elle ne le modifie pas.</li>
+    </ul>
+    <p>Ces lectures se font sur le téléphone. Aucune de ces données n'est envoyée à un serveur
+      d'ActivityTrack : il n'en existe pas.</p>
+
+    <h2>La sauvegarde</h2>
+    <p>Tu peux sauvegarder tes données pour ne pas les perdre, par exemple en changeant de téléphone.</p>
+    <ul>
+      <li>La sauvegarde est <strong>chiffrée sur le téléphone</strong> (AES-256-GCM), avec une clé tirée du
+        mot de passe que tu choisis. Sans ce mot de passe, elle ne peut pas être lue, ni par Google, ni par
+        le développeur de l'appli, ni par personne d'autre.</li>
+      <li>Tu peux <strong>exporter un fichier</strong> à l'endroit de ton choix.</li>
+      <li>Si tu connectes ton compte Google, la sauvegarde chiffrée est aussi rangée dans un
+        <strong>dossier caché réservé à l'appli, dans ton propre Google Drive</strong>. L'appli demande
+        uniquement l'autorisation <code>drive.appdata</code> : elle ne voit pas tes autres fichiers Drive,
+        et tes autres applis ne voient pas ce dossier.</li>
+    </ul>
+
+    <h2>Les données Google</h2>
+    <p>ActivityTrack utilise l'accès à Google Drive uniquement pour y enregistrer, lister, relire et
+      supprimer ses propres sauvegardes chiffrées. Ces données ne sont ni partagées, ni vendues, ni
+      utilisées pour de la publicité. L'utilisation et le transfert des informations reçues des API Google
+      respectent les
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Règles relatives aux
+      données utilisateur des services d'API Google</a>, y compris les exigences d'utilisation limitée.</p>
+
+    <h2>Partage</h2>
+    <p>ActivityTrack ne partage tes données avec personne. Il n'y a ni publicité, ni outil de statistiques,
+      ni service tiers de suivi dans l'appli.</p>
+
+    <h2>Garder la main sur tes données</h2>
+    <ul>
+      <li><strong>Désinstaller l'appli</strong> efface les données enregistrées sur le téléphone.</li>
+      <li>Tu peux <strong>retirer l'accès à Drive</strong> à tout moment, dans l'appli ou dans les réglages
+        de ton compte Google. Les sauvegardes du dossier caché peuvent être supprimées depuis Google Drive
+        (Paramètres → Gérer les applications).</li>
+      <li>Les données de Health Connect restent gérées par Health Connect et par les applis qui les ont
+        écrites.</li>
+    </ul>
+
+    <h2>Enfants</h2>
+    <p>ActivityTrack ne s'adresse pas aux enfants.</p>
+
+    <h2>Modifications</h2>
+    <p>Si ces règles changent, cette page est mise à jour et sa date aussi.</p>
+
+    <footer>ActivityTrack · règles en vigueur depuis le 4 décembre 2026</footer>
+  </main>
+</body>
+</html>

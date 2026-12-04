@@ -1,0 +1,47 @@
+/* Pages publiques d'ActivityTrack : sobres, lisibles, clair et sombre. */
+:root {
+  --bg: #f4f9f9;
+  --surface: #ffffff;
+  --text: #16242a;
+  --muted: #4a5a60;
+  --accent: #0b7380;
+  --border: #d5e3e5;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14161c;
+    --surface: #1d2028;
+    --text: #e8eef0;
+    --muted: #b3c0c4;
+    --accent: #5fd3c9;
+    --border: #2e333d;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 .5rem; }
+p, li { max-width: 65ch; }
+.lead { color: var(--muted); font-size: 1.1rem; margin-top: 0; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+footer { color: var(--muted); font-size: .9rem; margin-top: 3rem; }
